@@ -55,6 +55,14 @@ summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0;color:var(--mu
 .reflex{background:var(--bg2);border-left:5px solid var(--accent);padding:1.2rem 1.4rem;border-radius:0 14px 14px 0}
 .perfil{display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center}
 .perfil img{width:130px;height:156px;object-fit:cover;border-radius:18px}
+/* Tablas y comparaciones */
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+table{width:100%;min-width:620px;border-collapse:collapse;font-size:.93rem}
+th,td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--bg2)}tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:var(--accent)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.duo h4{color:var(--accent)}.duo ul{padding-left:1.1rem;margin:.4rem 0}
 /* Quiz */
 .q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.2rem;box-shadow:var(--shadow)}
 .opts{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
@@ -86,6 +94,7 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);background:var(-
     <a href="#intro">Introducción</a>
     <a href="#tematica">Temática</a>
     <a href="#noverbal">No verbal</a>
+    <a href="#modelos">Modelos</a>
     <a href="#reto">Reto</a>
     <a href="#evidencias">Evidencias</a>
     <a href="#integrante">Integrante</a>
@@ -120,12 +129,35 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);background:var(-
 
 <section id="tematica">
   <h2>Temática vista en la formación</h2>
+  <h3>Los 4 pilares de la comunicación</h3>
+  <div class="grid3">
+    <article><h4>Escuchar</h4><p>Prestar atención a lo que dice la otra persona, sin interrumpir ni preparar la respuesta mientras habla.</p></article>
+    <article><h4>Observar</h4><p>Fijarme en lo que no se dice con palabras: gestos, postura, mirada, tono y contexto.</p></article>
+    <article><h4>Analizar</h4><p>Pensar y evaluar lo que escuché y vi para entender la intención del mensaje antes de responder.</p></article>
+    <article><h4>Percibir</h4><p>Captar las emociones y el sentido de fondo que el otro quiere transmitir.</p></article>
+  </div>
+
+  <h3>Comunicación subjetiva y objetiva</h3>
+  <div class="duo">
+    <article><h4>Subjetivo → Comunicación</h4><ul><li>Se habla en 1.ª persona (“yo”).</li><li>Tiene un 100 % de emociones.</li><li>Es parcial: parte de lo que yo siento y opino.</li></ul></article>
+    <article><h4>Objetivo → Información</h4><ul><li>Se habla en 3.ª persona.</li><li>Tiene un 0 % de emociones.</li><li>Es imparcial: sirve a cualquier otro y a lo común; es el lenguaje de los informes.</li></ul></article>
+  </div>
+  <p>Por eso hablar en primera persona es una característica asertiva: expreso lo que yo siento sin presentarlo como un hecho absoluto sobre el otro.</p>
+
+  <h3>Forma, tipo y estilo de una conversación</h3>
+  <p class="hint">Son tres cosas distintas, aunque a veces se confundan.</p>
+  <div class="grid3">
+    <article><h4>Forma</h4><p>Cómo se presenta el mensaje: oral, escrita o gestual, y por qué canal viaja.</p></article>
+    <article><h4>Tipo</h4><p>La actitud con la que me comunico: pasiva, agresiva, pasivo-agresiva o asertiva.</p></article>
+    <article><h4>Estilo</h4><p>Mi manera personal y habitual de expresarme: vocabulario, tono, ritmo y expresividad.</p></article>
+  </div>
+
   <h3>Tipos de comunicación</h3>
   <p class="hint">Toca cada tipo para ver su descripción.</p>
   <div>
-    <details><summary>Pasiva</summary><p>Me callo lo que siento o necesito por pena o miedo a tener problemas y dejo que otros decidan por mí. Pone a los demás por encima de uno mismo.</p></details>
-    <details><summary>Agresiva</summary><p>Exijo lo que quiero sin respetar a la otra persona: interrumpo, descalifico su opinión y uso una postura y una mirada intimidantes.</p></details>
-    <details><summary>Pasivo-agresiva</summary><p>No digo las cosas de frente; uso indirectas, sarcasmo y comentarios con doble sentido para incomodar o iniciar un conflicto.</p></details>
+    <details><summary>Pasiva</summary><p>Me callo lo que siento o necesito por pena o miedo a tener problemas y dejo que otros decidan por mí. Pone a los demás por encima de uno mismo. Es una actitud sumisa que suele nacer de la inseguridad y termina en frustración.</p></details>
+    <details><summary>Agresiva</summary><p>Exijo lo que quiero sin respetar a la otra persona: interrumpo, descalifico su opinión y uso una postura y una mirada intimidantes. Busca imponer el “yo” y muchas veces esconde heridas emocionales.</p></details>
+    <details><summary>Pasivo-agresiva</summary><p>No digo las cosas de frente; uso indirectas, sarcasmo y comentarios con doble sentido para incomodar o iniciar un conflicto. Sus formas son la indirecta, la ironía, la pulla, la sátira, el sarcasmo y la burla; sostenidas en el tiempo pueden convertirse en bullying y llevar a la depresión.</p></details>
     <details open><summary>Asertiva</summary><p>Expreso lo que pienso de forma clara, honesta, directa y respetuosa. Es el punto medio ideal entre callarse e imponerse.</p></details>
   </div>
   <h3>Características de la comunicación asertiva</h3>
@@ -138,8 +170,18 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);background:var(-
     <article><h4>Banco de niebla</h4><p>Darle la razón al otro en parte de su argumento sin ceder en lo mío.</p></article>
     <article><h4>Pregunta asertiva</h4><p>Convertir una crítica en una pregunta para entender qué le molesta realmente al otro.</p></article>
   </div>
-  <h3>Funciones del lenguaje: la apelativa</h3>
-  <p>Cada mensaje tiene una intención. La función apelativa se centra en el receptor y busca influir en su conducta, decisión o respuesta, usando imperativos, preguntas, vocativos y llamados directos (“Cierra la puerta”, “¡Atención, estudiantes!”). Aparece en la publicidad, las instrucciones, las recomendaciones y las solicitudes. Por ejemplo, un letrero de biblioteca que pide guardar silencio busca que los visitantes cumplan la norma.</p>
+  <h3>Funciones del lenguaje (Jakobson)</h3>
+  <p>Roman Jakobson propone que cada elemento de la comunicación tiene una función. Estas son las seis; la apelativa se explica con más detalle justo debajo.</p>
+  <div class="grid3">
+    <article><h4>Emotiva / expresiva · emisor</h4><p>Expresa emociones, estados de ánimo o actitud de quien habla: “¡Qué alegría verte!”.</p></article>
+    <article><h4>Apelativa / conativa · receptor</h4><p>Influir o provocar una respuesta del receptor.</p></article>
+    <article><h4>Referencial · contexto</h4><p>Informa sobre hechos o la realidad de manera objetiva: “Hoy llueve en Medellín”.</p></article>
+    <article><h4>Fática · canal</h4><p>Abre, mantiene o cierra el contacto: “¿Aló?”, “¿Me escuchas?”.</p></article>
+    <article><h4>Poética · mensaje</h4><p>Cuida la forma del mensaje por su belleza: metáforas, rimas, juegos de palabras.</p></article>
+    <article><h4>Metalingüística · código</h4><p>Usa el lenguaje para hablar del propio lenguaje: “‘Asertivo’ significa que…”.</p></article>
+  </div>
+  <h3>La función apelativa</h3>
+  <p>Cada mensaje tiene una intención. La función apelativa se centra en el receptor y busca influir en su conducta, decisión o respuesta, usando imperativos, preguntas, vocativos y llamados directos (“Cierra la puerta”, “¡Atención, estudiantes!”). Aparece en la publicidad, las instrucciones, las recomendaciones y los discursos o solicitudes, con intenciones como convencer, pedir, ordenar, invitar y advertir. Por ejemplo, un letrero de biblioteca que pide guardar silencio busca que los visitantes cumplan la norma.</p>
 </section>
 
 <section id="noverbal">
@@ -148,6 +190,24 @@ footer{text-align:center;padding:2.5rem 1rem;color:var(--muted);background:var(-
   <div class="grid3"><article class="nv"><h4>Kinesis</h4><p>Estudia los movimientos del cuerpo: postura, mirada, gestos y orientación.</p><p><small>En <em>El abuelo</em>: Igor reacciona con la cabeza y el rostro mientras escucha a Irina.</small></p></article><article class="nv"><h4>Microexpresiones</h4><p>Expresiones faciales muy breves e involuntarias que revelan una emoción.</p><p><small>En <em>El abuelo</em>: Los cambios breves en el rostro de Igor al recordar su pasado (13:28).</small></p></article><article class="nv"><h4>Proxemia</h4><p>Cómo usamos la distancia y el espacio al relacionarnos.</p><p><small>En <em>El abuelo</em>: La distancia entre Irina e Igor al conversar (10:08).</small></p></article><article class="nv"><h4>Paralenguaje</h4><p>La forma de decir algo: tono, volumen, ritmo, pausas y entonación.</p><p><small>En <em>El abuelo</em>: La voz de Irina al hablar de Ania (11:05).</small></p></article><article class="nv"><h4>Emblemas</h4><p>Gestos con significado convencional que pueden reemplazar palabras.</p><p><small>En <em>El abuelo</em>: Un gesto que refuerza una disculpa (1:32:07).</small></p></article><article class="nv"><h4>Ademanes</h4><p>Movimientos que acompañan el habla para ilustrar o enfatizar ideas.</p><p><small>En <em>El abuelo</em>: Las manos durante el diálogo sobre responsabilidades parentales (14:07).</small></p></article><article class="nv"><h4>Vestimenta</h4><p>La ropa como signo social: pertenencia, rol, época y cuidado personal.</p><p><small>En <em>El abuelo</em>: La ropa en la velada benéfica de Yulia (1:00:56).</small></p></article><article class="nv"><h4>Protocolo</h4><p>Normas sociales y contextuales que orientan el comportamiento.</p><p><small>En <em>El abuelo</em>: El trato formal en el encuentro con la Agencia Educativa (48:33).</small></p></article><article class="nv"><h4>Saludo</h4><p>Primer intercambio corporal que reconoce al otro y define el tono del encuentro.</p><p><small>En <em>El abuelo</em>: El saludo inicial cuando llegan por Igor (00:56).</small></p></article></div>
   <h3>Aprendizaje</h3>
   <div class="reflex"><p>La comunicación no verbal no es un código universal ni una fórmula para adivinar pensamientos: su sentido depende del contexto, la cultura y la relación entre las personas. Observar varias señales evita interpretaciones apresuradas, y escuchar también implica mirar con respeto y atención.</p></div>
+</section>
+
+<section id="modelos">
+  <h2>Modelo tradicional vs. modelo de Jakobson</h2>
+  <p>Ambos modelos usan los mismos seis elementos del proceso comunicativo. La diferencia es que el modelo tradicional los describe, mientras que Jakobson le asigna una función a cada uno, y en clase vimos que cada función se puede relacionar con recursos de la comunicación no verbal.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Elemento</th><th>Modelo tradicional</th><th>Modelo de Jakobson (función)</th><th>Recurso no verbal</th></tr></thead>
+    <tbody>
+      <tr><td>Emisor</td><td>Quien envía la información.</td><td>Emotiva: expresa sus emociones.</td><td>Kinesis</td></tr>
+      <tr><td>Receptor</td><td>Quien recibe la información.</td><td>Apelativa: busca influir en él.</td><td>Proxemia</td></tr>
+      <tr><td>Mensaje</td><td>La información que se transmite.</td><td>Poética: cuida cómo se dice.</td><td>Protocolo, vestimenta y saludo</td></tr>
+      <tr><td>Código</td><td>El lenguaje que ambos comparten.</td><td>Metalingüística: habla del propio código.</td><td>Emblemas y ademanes</td></tr>
+      <tr><td>Canal</td><td>El medio por el que viaja el mensaje.</td><td>Fática: mantiene el contacto.</td><td>Paralenguaje</td></tr>
+      <tr><td>Contexto</td><td>La situación en la que ocurre.</td><td>Referencial: alude a la realidad.</td><td>Microexpresiones (Paul Ekman) e intensidad</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Conclusión</h3>
+  <div class="reflex"><p>El modelo tradicional sirve para identificar quién dice qué, por dónde y en qué situación. El de Jakobson va más allá: explica para qué se usa cada elemento, deja ver que emisor y receptor intercambian papeles y conecta la teoría con lo que el cuerpo, la distancia y la voz comunican, algo clave para la comunicación asertiva.</p></div>
 </section>
 
 <section id="reto">
